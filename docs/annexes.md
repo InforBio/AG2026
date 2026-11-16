@@ -2,41 +2,6 @@
 
 Cette page regroupe différentes solutions utilisées dans Galaxy au cours des travaux pratiques 
 
-<!---
-
---------------------------------------------------------------------------------
-## Commandes du programme screen
-
-Screen est un programme linux utile qui crée, attache, détache ou rattache des sessions shell "virtuelles". Screen permet d'exécuter des processus linux simultanés dans des environnements isolés qui peuvent être mis en arrière-plan tout en travaillant avec la console à d'autres tâches.
-
-Commandes utiles :
-
-- `screen -ls` liste toutes les sessions screen disponibles, attachées (actuellement actives) ou détachées en arrière-plan ;
-- `screen -r <session>` rattache une session écran détachée ;
-- `CtrlA puis D` détache la session active ;
-- Tapez `exit` pour mettre fin à la session active ;
-- `screen -S <session>` crée une nouvelle session.
-
-
---------------------------------------------------------------------------------
-## Gestion du serveur Galaxy
-
-- `galaxyctl status` donne l'état du serveur galaxy ;
-- `galaxyctl start` si d'aventure le serveur galaxy est arrêté, mais cela ne devrait pas arriver ;
-- `galaxyctl stop` pour arrêter le serveur, mais il n'y a en principe pas de raison de le faire ;
-- `galaxyctl restart` pour redémarrer le serveur, utile si besoin de mettre à jour des références, des changements de préférence, etc. 
-
-Au redémarrage d'une machine virtuelle (VM) suspendue, on retrouve Galaxy dans l'état où il était lors de sa suspension. À noter cependant que si on suspend la VM au milieu d'un job Galaxy en exécution cela mettra le job en question en erreur.
-
--->
-
-
---------------------------------------------------------------------------------
-## Résoudre les jobs bloqués dans Galaxy
-
-Si après une réactivation de votre VM dans Galaxy vos jobs sont grisés, le gestionnaire slurm installé sur votre serveur est bloqué.
-
-Pour le relancer, [suivez les indications du tutoriel STARTbio](https://artbio.github.io/startbio/AnalyseGenomes_2025/manage_VM/#3-stalled-jobs-in-your-galaxy-histories).
 
 
 --------------------------------------------------------------------------------
@@ -53,22 +18,6 @@ Pour changer le type d’un fichier, il faut cliquer sur l’icône en forme de 
 Dans le menu déroulant remplacer « fastq.gz », le type actuel, par « fastqsanger.gz ». Puis cliquer sur "Changer le format des données"
 
 ![Changer le type des données](img/annexes/change_datatype2.png "Changer le type des données")
-
-
---------------------------------------------------------------------------------
-## Résoudre les problèmes d'affichage HTML dans Galaxy
-
-Il est possible que les sorties de certains outils ne s'affichent pas dans Galaxy comme par exemple FastQC.
-
-Pour les afficher il faut les autoriser spécifiquement :
-
-1. Aller dans le menu "Admin"
-2. Dans le menu de gauche, dans la partie "Tool Management", choisir "Manage Allowlist"
-3. Rechercher "FastQC" dans la liste, cliquer sur n'importe quelle case de la ligne. Elle va disparaître et s'afficher dans l'onglet "HTML Rendered"
-
-![Whitelist](img/annexes/whitelist.png "Autoriser l'affichage HTML")
-
-Ce système protège l'injection de code dans les pages HTML.
 
 
 --------------------------------------------------------------------------------
@@ -134,41 +83,4 @@ Sélectionnez "Export URL from another Galaxy instance" puis collez l'URL de l'h
 ![Import d'histoire](img/annexes/history_upload2.png "Import d'histoire")
 
 Une fois importé, pensez à le renommer pour lui donner un nom plus explicite.
-
---------------------------------------------------------------------------------
-## Sauvegarde d'une machine virtuelle
-
-### Création d'un instantané
-
-Vous pouvez créer un instantané pour sauvegarder votre disque à des étapes importantes en cas de problème. Par exemple une fois toutes les tutoriels terminés avant de démarrer votre analyse personnelle ou pour augmenter l'espace disponible.
-
-- Allez dans l'application "Instances de VM", cliquer sur le nom de la VM
-- Dans la section "Stockage" cliquez sur le nom du disque de démarrage
-- Puis cliquez sur "Créer un instantané" dans la barre de menu du haut
-- Pramètres
-	- Nom : tp-galaxy-ag2025
-	- Description : Sauvegarde de la VM du TP AG2025 après les 2 jours de tutoriels
-	- Type de source de l'instantané : Disque
-	- Disque source : test-galaxy-4
-	- Type : instantané
-	- Emplacement : Régional - europe-north1
-
-!!! danger "Attention"
-
-	Choisissez l'emplacement là où vous avez créé votre VM.
-
-
-![Création d'un instantané](img/annexes/snapshot_creation.png "Création d'un instantané")
-
-Vous pouvez obtenir plus d'information en consultant la documentation [Créer des instantanés de disque](https://cloud.google.com/compute/docs/disks/create-snapshots?hl=fr)
-
-### Utilisation d'un instantané
-
-En cas de problème avec votre VM vous pouvez repartir d'une sauvegarde sans être obligé de tout réinstaller.
-
-- La première étape consiste à créer une VM comme vous l'avez déjà fait en suivant [le tutoriel StartBio](https://artbio.github.io/startbio/AnalyseGenomes_2025/Deploy_server_from_VMI/#2-spin-off-your-galaxy-server-from-a-virtual-machine-image).
-- Puis dans disque de démarrage cliquer sur "Modifier" et dans l'onglet "Instantanés" choisir celui que vous avez créé.
-- Vous avez la possibilité d'augmenter la taille du disque si vous souhaitez obtenir plus d'espace sur votre VM.
-
-![Utilisation d'un instantané](img/annexes/snapshot_utilisation.png "Utilisation d'un instantané")
 
