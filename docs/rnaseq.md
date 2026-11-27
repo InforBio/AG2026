@@ -15,7 +15,7 @@
 
 Vous allez partir de l'historique que vous avez créé où se trouve les données de séquençage des ARN WT et GLKD.
 
-Vous pouvez retrouver les noms des deux échantillons sur lesquels vous aller travailler dans le [tableau partagé accessible en ligne](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=418538100).
+Vous pouvez retrouver les noms des deux échantillons sur lesquels vous aller travailler dans le [tableau partagé accessible en ligne](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?usp=sharing).
 
 Les librairies ont été préparées à l'aide du protocole [RNA RiboZero Stranded d'Illumina](https://support.illumina.com/sequencing/sequencing_kits/illumina-stranded-total-rna-ligation-ribo-zero-plus.html). Ce protocole utiliser une méthode de déplétion ribosomique et pas de purification polyA.
 
@@ -24,7 +24,7 @@ Les librairies ont été préparées à l'aide du protocole [RNA RiboZero Strand
 
 Comme dans la partie sur les [petits ARN](./srna.md#controle-qualite-des-lectures), regardez les résultats du contrôle de qualité effectué par FastQC sur les fichiers fastq pour les 2 échantillons.
 
-Reportez le "nombre lectures totales" et le "%GC" dans le [tableau partagé](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=418538100).
+Reportez le "nombre lectures totales" et le "%GC" dans le [tableau partagé](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?usp=sharing).
 
 
 !!! hint "Questions"
@@ -47,7 +47,7 @@ Vous allez utiliser bowtie pour réaliser l’alignement des lectures obtenues s
 
 ### Test des paramètres d'alignement
 
-Ouvrez le [tableau partagé](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=871313255) dans une nouvelle fenêtre de votre navigateur. Rendez-vous dans l'onglet "Test alignement RNAseq".
+Ouvrez le [tableau partagé](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?usp=sharing) dans une nouvelle fenêtre de votre navigateur. Rendez-vous dans l'onglet "Test alignement RNAseq".
 
 Vous allez lancer deux alignements sur les jeux de paramètres indiqués dans le tableau. Le premier en tant que testeur, le second en tant que relecteur.
 
@@ -60,7 +60,7 @@ Vous allez utiliser l’outil ***Map with Bowtie for Illumina*** sur les donnée
 ![Alignement avec Bowtie](img/rna/bowtie3.png "Alignement avec Bowtie")
 ![Alignement avec Bowtie](img/rna/bowtie4.png "Alignement avec Bowtie")
 
-Une fois l'alignement effectué, indiquez le nombre, le pourcentage de lectures alignées et le temps mis par le programme à s'exécuter dans l'[onglet "Test alignement RNAseq" du tableau partagé](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=871313255) sur la ligne des paramètres dont vous avez la charge en tant que testeur. Vérifiez que vous obtenez les mêmes résultats que ceux indiqués par le testeur dans la ligne où vous êtes le relecteur.
+Une fois l'alignement effectué, indiquez le nombre, le pourcentage de lectures alignées et le temps mis par le programme à s'exécuter dans l'[onglet "Test alignement RNAseq" du tableau partagé](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?usp=sharing) sur la ligne des paramètres dont vous avez la charge en tant que testeur. Vérifiez que vous obtenez les mêmes résultats que ceux indiqués par le testeur dans la ligne où vous êtes le relecteur.
 
 !!! note ""
 
@@ -70,7 +70,7 @@ Une fois l'alignement effectué, indiquez le nombre, le pourcentage de lectures 
 
 	- Suite à ces tests quels sont les paramètres que vous allez choisir pour aligner vos échantillons ?
 
-Reporter ces paramètres dans l'[onglet "ARN" du tableau partagé](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=418538100).
+Reporter ces paramètres dans l'[onglet "ARN" du tableau partagé](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?usp=sharing).
 
 !!! danger "Attention"
 
@@ -83,7 +83,7 @@ Maintenant que vous avez déterminé les options qui vous paraissent les plus pe
 
 ![Alignement avec Bowtie](img/rna/bowtie_rna.png "Alignement avec Bowtie")
 
-Reportez le "nombre d'alignements" et vos paramètres dans le [tableau partagé](https://docs.google.com/spreadsheets/d/1ZGyRM1YU9N70Mh-RY5eBubg1dgWqcuvPiPh3lcr1ZeE/edit?gid=418538100).
+Reportez le "nombre d'alignements" et vos paramètres dans le [tableau partagé](https://docs.google.com/spreadsheets/d/1X8A8y61gAt_ZFQp4_tQPKUcG2UzCglZPfCowDW1EC-8/edit?gid=418538100#gid=418538100).
 
 !!! danger "Attention"
 
